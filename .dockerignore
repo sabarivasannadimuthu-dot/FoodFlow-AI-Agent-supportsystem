@@ -1,0 +1,14 @@
+.env
+.env.*
+.venv
+venv
+**/__pycache__
+.pytest_cache
+.langgraph_api
+.git
+*.log
+*.db
+.streamlit/secrets.toml
+data/index/*.faiss
+data/index/*.npy
+data/index/chunks.json

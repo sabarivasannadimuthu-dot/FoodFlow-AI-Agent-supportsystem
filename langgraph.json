@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "graphs": { "foodflow": "./graph/workflow.py:graph" },
+  "env": ".env"
+}

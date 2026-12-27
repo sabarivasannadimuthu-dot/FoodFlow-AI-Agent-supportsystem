@@ -1,0 +1,7 @@
+order_id,customer_id,restaurant_id,partner_id,status,items,item_total,delivery_fee,minutes_late,hours_since_delivery
+ORD-FF-1001,CUS1001,RST001,DP001,OUT_FOR_DELIVERY,"[{""name"": ""Masala Dosa"", ""price"": 120}, {""name"": ""Filter Coffee"", ""price"": 60}]",180,30,28,
+ORD-FF-1002,CUS1002,RST003,DP002,PREPARING,"[{""name"": ""Veg Biryani"", ""price"": 220}, {""name"": ""Raita"", ""price"": 40}]",260,35,0,
+ORD-FF-1003,CUS1003,RST002,DP001,DELIVERED,"[{""name"": ""Pasta"", ""price"": 280}, {""name"": ""Garlic Bread"", ""price"": 110}, {""name"": ""Lemonade"", ""price"": 90}]",480,40,5,3
+ORD-FF-1004,CUS1004,RST003,DP003,DELIVERED,"[{""name"": ""Paneer Biryani"", ""price"": 260}, {""name"": ""Gulab Jamun"", ""price"": 80}]",340,35,55,30
+ORD-FF-1005,CUS1005,RST001,DP002,PLACED,"[{""name"": ""Idli Plate"", ""price"": 90}, {""name"": ""Vada"", ""price"": 70}]",160,25,0,
+ORD-FF-1006,CUS1006,RST002,DP003,DELIVERED,"[{""name"": ""Family Meal"", ""price"": 850}]",850,50,0,1

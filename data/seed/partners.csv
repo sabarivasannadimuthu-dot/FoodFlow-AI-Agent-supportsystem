@@ -1,0 +1,4 @@
+partner_id,name,vehicle,phone,pending_payout,payout_status
+DP001,Demo Partner Arun,scooter,00000-90001,1240,SCHEDULED
+DP002,Demo Partner Bala,bicycle,00000-90002,860,UNDER_REVIEW
+DP003,Demo Partner Devi,motorbike,00000-90003,0,PAID

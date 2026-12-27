@@ -1,0 +1,3 @@
+ticket_id,owner_id,order_id,category,summary,status
+TKT-0001,CUS1004,ORD-FF-1004,delay,Order arrived very late,OPEN
+TKT-0002,DP002,,partner_payment,Payout amount query,UNDER_REVIEW

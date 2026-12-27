@@ -1,0 +1,4 @@
+restaurant_id,name,cuisine,rating,open_complaints
+RST001,Blue Lantern Kitchen,South Indian,4.5,1
+RST002,Copper Spoon Cafe,Continental,4.1,0
+RST003,Mango Leaf House,Biryani,4.3,2
